@@ -23,3 +23,12 @@ Resources in Acid are found by registered paths, for development symbolic links 
 
 * [Scripts/link-resources.bat](https://github.com/mattparks/Acid-Guide/Scripts/link-resources.bat)
 * [Scripts/link-resources.sh](https://github.com/mattparks/Acid-Guide/Scripts/link-resources.sh)
+
+# Update Acid
+If Acid has been added to your game as a submodule it and any other submodule can be updated and forced to master using these three git commands.
+
+```git
+git submodule foreach git fetch origin
+git submodule foreach git reset --hard origin/master
+git submodule foreach git pull origin master
+```
