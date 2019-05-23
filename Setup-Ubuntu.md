@@ -1,4 +1,4 @@
-# System Setup (Ubuntu)
+# System Setup
 ```console
 sudo add-apt-repository ppa:ubuntu-toolchain-r/test
 sudo apt-get update
