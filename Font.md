@@ -27,5 +27,5 @@ Using your new fonts in Acid is fairly straight forward, the image above shows h
 
 Usage in Acid will follow type name, style as shown below: 
 ```cpp
-FontType::Resource("Fonts/ProximaNova", "Regular")
+FontType::Create("Fonts/ProximaNova", "Regular")
 ```
