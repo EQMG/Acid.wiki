@@ -9,6 +9,7 @@ Once you have Brew setup these Terminal commands can be run to install CMake, Op
 ```console
 brew update
 brew install pkg-config
+brew install python3
 brew install cmake
 brew install openal-soft
 brew install freetype
