@@ -24,6 +24,14 @@ sudo update-alternatives --install /usr/bin/clang++ clang++ /usr/bin/clang++-6.0
 sudo update-alternatives --install /usr/bin/clang clang /usr/bin/clang-6.0 1000
 ```
 
+If you have an outdated version of CMake:
+```console
+wget -O - https://apt.kitware.com/keys/kitware-archive-latest.asc 2>/dev/null | sudo apt-key add -
+sudo apt-add-repository 'deb https://apt.kitware.com/ubuntu/ bionic main'
+sudo apt-get update
+sudo apt-get install cmake
+```
+
 # Building
 If you are using a IDE that supports CMake file build like CLion you can skip these next steps under building. 
 Otherwise within your clone of Acid you can begin building, first we create a new Build folder where the makefiles and binaries will be located and run make:
