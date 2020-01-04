@@ -16,12 +16,12 @@ sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-7 90
 Or if you want to build with Clang:
 ```console
 wget -O - https://apt.llvm.org/llvm-snapshot.gpg.key | sudo apt-key add -
-sudo apt-add-repository "deb http://apt.llvm.org/xenial/ llvm-toolchain-xenial-6.0 main"
+sudo apt-add-repository "deb http://apt.llvm.org/xenial/ llvm-toolchain-xenial-9 main"
 sudo apt-get update
-sudo apt-get install -y clang-6.0
+sudo apt-get install -y clang-9
 sudo apt-get update -qq
-sudo update-alternatives --install /usr/bin/clang++ clang++ /usr/bin/clang++-6.0 1000
-sudo update-alternatives --install /usr/bin/clang clang /usr/bin/clang-6.0 1000
+sudo update-alternatives --install /usr/bin/clang++ clang++ /usr/bin/clang++-9 1000
+sudo update-alternatives --install /usr/bin/clang clang /usr/bin/clang-9 1000
 ```
 
 If you have an outdated version of CMake:
