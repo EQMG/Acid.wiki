@@ -24,6 +24,9 @@ sudo update-alternatives --install /usr/bin/clang clang /usr/bin/clang-9 1000
 sudo update-alternatives --install /usr/bin/clang++ clang++ /usr/bin/clang++-9 1000
 export CC=/usr/bin/clang-9
 export CXX=/usr/bin/clang++-9
+export LD_LIBRARY_PATH=/usr/bin/clang++-9/lib
+export PATH=/usr/bin/clang++-9/bin:$PATH
+sudo ldconfig
 ```
 
 If you have an outdated version of CMake:
