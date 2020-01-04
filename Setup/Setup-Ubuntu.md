@@ -20,8 +20,10 @@ sudo apt-add-repository "deb http://apt.llvm.org/xenial/ llvm-toolchain-xenial-9
 sudo apt-get update
 sudo apt-get install -y clang-9
 sudo apt-get update -qq
-sudo update-alternatives --install /usr/bin/clang++ clang++ /usr/bin/clang++-9 1000
 sudo update-alternatives --install /usr/bin/clang clang /usr/bin/clang-9 1000
+sudo update-alternatives --install /usr/bin/clang++ clang++ /usr/bin/clang++-9 1000
+export CC=/usr/bin/clang-9
+export CXX=/usr/bin/clang++-9
 ```
 
 If you have an outdated version of CMake:
