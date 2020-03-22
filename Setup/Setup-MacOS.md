@@ -26,8 +26,6 @@ mkdir Build && cd Build
 cmake .. -G "Xcode" -DCMAKE_BUILD_TYPE=Release
 ```
 
->Shared libs are disabled on macOS due to some minor CMake issues with output linkage. These commands also show Release mode build, Debug or ReleaseWithDebInfo could be substituted in.
-
 You can now open the `Build/Acid.xcodeproj` file with XCode, or build from the command line:
 ```console
 xcodebuild -quiet -target Acid -configuration Release
