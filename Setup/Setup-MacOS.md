@@ -13,7 +13,7 @@ brew install python3
 brew install cmake
 brew install openal-soft
 brew install freetype
-brew tap caskroom/cask
+brew tap homebrew/cask
 brew cask install apenngrace/vulkan/vulkan-sdk
 ```
 > If you have a version of CMake below 3.11.0 you may need to run update instead of install.
